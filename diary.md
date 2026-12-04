@@ -1,6 +1,8 @@
 ## 2026/12/04
 
+https://lemire.me/blog/2026/12/04/research-is-not-being-disrupted/
 
+めっちゃいい話だ。
 
 ## 2026/12/03
 
