@@ -1,3 +1,16 @@
+## 2026/12/25
+
+最近Loop Transformerの話をよく目にしますね。来年はLooped Transformerの時代が来る！となるといいですね。
+
+朝起きたらサンタからなにか来てた (筆者に) 。
+
+<img width="3000" height="4000" alt="IMG_20261225_075656_381" src="https://github.com/user-attachments/assets/69a199ee-ec89-4433-a208-82648eb74ec9" />
+
+中身はこれだった。これはドラえもんではなく、ドラえもんに出てくる猫。見た目がドラえもんに似ているのはたまたま。ドラえもん37巻に出てくる「カムカムキャットフード」という話に出てくる、カムカムキャットフードを食べさせられ、後につぶれかけたラーメン屋で飼われることになる捨て猫である。かわいい。
+
+<img width="3000" height="4000" alt="IMG_20261225_080301_457" src="https://github.com/user-attachments/assets/2ce557ae-a6c9-4057-9da6-435a5295fc9e" />
+
+
 ## 2026/12/24
 
 [olaf](https://github.com/hidetatz/olaf)のAttentionをFlashAttention-2と同レベルの高速化しようとしているんだけどかなりむずい。FlashAttention-2マジですごい。天才が作っている。
